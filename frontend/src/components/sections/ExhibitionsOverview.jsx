@@ -28,8 +28,10 @@ export default function ExhibitionsOverview() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="pointer-events-auto -mx-4 rounded-2xl bg-gradient-to-r from-ink-950/80 via-ink-950/50 to-transparent px-4 pt-4 sm:-mx-6 sm:px-6">
           <SectionHeading
-            eyebrow="Work"
-            title={<span id="projects-title">Projects &amp; live demos</span>}
+            id="projects-title"
+            eyebrow="Selected work"
+            title="Projects &"
+            accent="live demos"
             description="Every project with its real status. The first three have working demos you can try right here; each has a full case study."
           />
         </div>

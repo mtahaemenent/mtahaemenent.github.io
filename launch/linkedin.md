@@ -25,14 +25,14 @@ Background:
 
 How I work: free call → fixed written quote → weekly updates → delivery with two weeks of support.
 
-Portfolio and case studies: https://mtaha2588.github.io
+Portfolio and case studies: https://mtahaemenent.github.io
 Get in touch: sigmaemenent@gmail.com or via the contact form on my site.
 
 ## Featured section (add these links)
 
-1. https://mtaha2588.github.io (Portfolio)
-2. https://mtaha2588.github.io/projects/avalanche-intelligence-platform (Avalanche Risk Intelligence Portal)
-3. https://mtaha2588.github.io/projects/ai-business-automation-agent (AI Business Automation Agent)
+1. https://mtahaemenent.github.io (Portfolio)
+2. https://mtahaemenent.github.io/projects/avalanche-intelligence-platform (Avalanche Risk Intelligence Portal)
+3. https://mtahaemenent.github.io/projects/ai-business-automation-agent (AI Business Automation Agent)
 4. [IEEE paper link, once you have it]
 
 ## Experience entries
@@ -50,7 +50,7 @@ Then: Python, Computer Vision, Convolutional Neural Networks (CNN), PyTorch, Sci
 
 ## First post (after the site is live)
 
-I just launched my portfolio: https://mtaha2588.github.io
+I just launched my portfolio: https://mtahaemenent.github.io
 
 It's an interactive 3D "AI universe": each project has its own exhibition, and some have working demos you can try in the browser, including an avalanche risk portal, a workflow-automation agent and a lead-scoring pipeline. Every case study states its real status, so you can see exactly what is built and what is in progress.
 

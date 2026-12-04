@@ -26,7 +26,7 @@ export const profile = {
   // Contact & social. Use full URLs.
   email: "sigmaemenent@gmail.com",
   linkedin: "",
-  github: "https://github.com/mtaha2588",
+  github: "https://github.com/mtahaemenent",
   links: {
     // Optional. Each one stays hidden until filled in.
     whatsapp: "", // international format, digits only after "+", e.g. "+923001234567"

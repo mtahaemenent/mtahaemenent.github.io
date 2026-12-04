@@ -21,7 +21,7 @@ export default function SocialLinks({ className = "", includeEmail = true }) {
           aria-label={label}
           title={label}
           {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-line-strong bg-ink-900/60 text-fg-muted transition-all hover:-translate-y-0.5 hover:border-cyan/50 hover:text-fg"
+          className="grid h-10 w-10 place-items-center rounded-full border border-line-strong bg-white/[0.03] text-fg-muted shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/[0.06] hover:text-fg"
         >
           <Icon size={18} />
         </a>

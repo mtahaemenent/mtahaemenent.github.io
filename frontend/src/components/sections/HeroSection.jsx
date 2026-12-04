@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowRight, CalendarCheck, Download, MapPin } from "lucide-react";
+import { ArrowRight, CalendarCheck, Download, MapPin } from "lucide-react";
 import { profile } from "../../data/profile";
 import { useUniverse } from "../../store/universe";
 import { scrollToSection } from "../../hooks/useScrollStations";
@@ -46,13 +46,18 @@ export default function HeroSection() {
               <button
                 type="button"
                 onClick={() => prefillContact()}
-                className="glass inline-flex items-center gap-2.5 rounded-full py-1.5 pr-4 pl-2.5 text-sm text-fg-muted transition-colors hover:text-fg"
+                className="glass group inline-flex items-center gap-2.5 rounded-full py-1.5 pr-3.5 pl-2.5 text-[13px] text-fg-muted transition-colors hover:text-fg"
               >
-                <span className="relative flex h-2.5 w-2.5">
+                <span className="relative flex h-2 w-2">
                   <span className="animate-ping-soft absolute inset-0 rounded-full bg-signal" />
-                  <span className="relative h-2.5 w-2.5 rounded-full bg-signal" />
+                  <span className="relative h-2 w-2 rounded-full bg-signal" />
                 </span>
                 {profile.availability.label}
+                <ArrowRight
+                  size={13}
+                  className="-ml-0.5 text-fg-subtle transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-fg"
+                  aria-hidden="true"
+                />
               </button>
             </motion.div>
           )}
@@ -60,20 +65,21 @@ export default function HeroSection() {
           <motion.h1
             id="hero-name"
             variants={item}
-            className="mt-6 font-display text-[2.15rem] leading-[1.05] font-semibold tracking-tight text-fg uppercase [text-shadow:0_2px_30px_rgba(5,5,5,0.9)] sm:text-5xl lg:text-[3.6rem]"
+            className="mt-7 font-display text-[2.9rem] leading-[0.95] font-semibold tracking-[-0.045em] text-fg [text-shadow:0_2px_30px_rgba(5,5,5,0.9)] sm:text-[4.2rem] lg:text-[4.9rem]"
           >
-            {/* Last name in red, like a brand mark */}
             {profile.name.split(" ").slice(0, -1).join(" ")}{" "}
-            <span className="text-cyan">{profile.name.split(" ").slice(-1)}</span>
+            <span className="accent-serif accent-red text-[1.08em] [text-shadow:none]">
+              {profile.name.split(" ").slice(-1)}
+            </span>
           </motion.h1>
 
-          <motion.ul variants={item} className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5" aria-label="Roles">
+          <motion.ul variants={item} className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1.5" aria-label="Roles">
             {roles.map((role, i) => (
               <li
                 key={role}
-                className="flex items-center gap-3 font-mono text-[12px] tracking-wide text-holo-cyan sm:text-[13px]"
+                className="flex items-center gap-3 font-mono text-[11px] tracking-[0.14em] text-fg-muted uppercase sm:text-[12px]"
               >
-                {i > 0 && <span className="h-1 w-1 rounded-full bg-holo-purple" aria-hidden="true" />}
+                {i > 0 && <span className="h-1 w-1 rounded-full bg-cyan/70" aria-hidden="true" />}
                 {role}
               </li>
             ))}
@@ -81,7 +87,7 @@ export default function HeroSection() {
 
           <motion.p
             variants={item}
-            className="mt-6 font-sans text-[1.35rem] leading-snug font-semibold tracking-tight text-fg [text-shadow:0_2px_24px_rgba(5,5,5,0.9)] sm:text-[1.65rem]"
+            className="mt-7 max-w-[34rem] font-sans text-[1.3rem] leading-[1.3] font-medium tracking-[-0.02em] text-fg [text-shadow:0_2px_24px_rgba(5,5,5,0.9)] sm:text-[1.55rem]"
           >
             {profile.valueLine}
           </motion.p>
@@ -94,7 +100,7 @@ export default function HeroSection() {
           </motion.p>
 
           <motion.p variants={item} className="mt-4 flex items-center gap-2 text-sm text-fg-muted">
-            <MapPin size={15} className="shrink-0 text-holo-cyan" aria-hidden="true" />
+            <MapPin size={15} className="shrink-0 text-fg-subtle" aria-hidden="true" />
             {profile.timezones}
           </motion.p>
 
@@ -131,11 +137,11 @@ export default function HeroSection() {
             <motion.ul
               variants={item}
               aria-label="Background"
-              className="mt-8 flex flex-wrap gap-x-5 gap-y-2 border-t border-line pt-5 text-[13px] text-fg-muted"
+              className="mt-9 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-6 text-[13px] text-fg-muted"
             >
               {profile.trust.map((t) => (
                 <li key={t} className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-holo-cyan" aria-hidden="true" />
+                  <span className="h-1 w-1 shrink-0 rounded-full bg-fg-subtle" aria-hidden="true" />
                   {t}
                 </li>
               ))}
@@ -164,10 +170,12 @@ export default function HeroSection() {
         initial={{ opacity: 0 }}
         animate={{ opacity: done && atTop ? 1 : 0 }}
         transition={{ delay: atTop ? 0.6 : 0, duration: 0.6 }}
-        className="pointer-events-auto absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 font-mono text-[10px] tracking-[0.3em] text-fg-subtle uppercase hover:text-fg sm:flex"
+        className="group pointer-events-auto absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 font-mono text-[10px] tracking-[0.3em] text-fg-subtle uppercase transition-colors hover:text-fg sm:flex"
       >
         Scroll to explore
-        <ArrowDown size={14} className="animate-bounce motion-reduce:animate-none" />
+        <span className="relative h-9 w-[1px] overflow-hidden bg-white/10" aria-hidden="true">
+          <span className="absolute inset-x-0 top-0 h-3 animate-[scroll-cue_1.8s_cubic-bezier(0.65,0,0.35,1)_infinite] bg-gradient-to-b from-transparent to-cyan motion-reduce:animate-none" />
+        </span>
       </motion.button>
     </section>
   );

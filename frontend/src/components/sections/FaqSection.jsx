@@ -39,20 +39,18 @@ export default function FaqSection() {
         )}
 
         <div className="pointer-events-auto">
-          <SectionHeading eyebrow="FAQ" title={<span id="faq-title">Common questions</span>} />
+          <SectionHeading id="faq-title" eyebrow="FAQ" title="Common" accent="questions" />
           <ul className="space-y-3">
             {FAQ.map((item) => (
               <li key={item.q}>
-                <details className="glass group rounded-xl !bg-ink-950/75 open:border-cyan/30">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-4 font-medium text-fg sm:p-5 [&::-webkit-details-marker]:hidden">
+                <details className="glass group rounded-2xl !bg-ink-950/75 transition-colors open:border-white/15 hover:border-white/12">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-medium tracking-[-0.01em] text-fg sm:px-6 [&::-webkit-details-marker]:hidden">
                     {item.q}
-                    <ChevronDown
-                      size={18}
-                      className="shrink-0 text-fg-muted transition-transform group-open:rotate-180"
-                      aria-hidden="true"
-                    />
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/10 text-fg-muted transition-all duration-300 group-open:rotate-180 group-open:border-cyan/40 group-open:text-cyan">
+                      <ChevronDown size={15} aria-hidden="true" />
+                    </span>
                   </summary>
-                  <p className="px-4 pb-4 text-sm leading-relaxed text-fg-muted sm:px-5 sm:pb-5">{item.a}</p>
+                  <p className="px-5 pb-5 text-sm leading-relaxed text-fg-muted sm:px-6 sm:pb-6">{item.a}</p>
                 </details>
               </li>
             ))}

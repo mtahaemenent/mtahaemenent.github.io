@@ -30,7 +30,7 @@ const iconFor = (title) => FEATURE_ICONS.find(([re]) => re.test(title))?.[1] ?? 
 
 function PlainShell({ children }) {
   return (
-    <article className="glass gradient-border rounded-2xl !bg-ink-950/70 p-5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] sm:p-7">
+    <article className="glass gradient-border rounded-[1.5rem] !bg-ink-950/75 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_40px_100px_-40px_rgba(0,0,0,0.95)] sm:p-8">
       {children}
     </article>
   );
@@ -39,7 +39,7 @@ function PlainShell({ children }) {
 function HoloShell({ children }) {
   return (
     <HoloGlassPanel>
-      <article className="p-5 sm:p-8">{children}</article>
+      <article className="p-6 sm:p-8">{children}</article>
     </HoloGlassPanel>
   );
 }
@@ -76,7 +76,7 @@ export default function ExhibitSection({ ex, station, number, demo, variant = "g
         <Reveal className={`pointer-events-auto w-full ${holo ? "max-w-[38rem] lg:pl-4" : "max-w-[36rem]"}`}>
           <Shell>
             {lite && (
-              <div className="-mx-5 -mt-5 mb-6 aspect-[5/3] overflow-hidden rounded-t-2xl border-b border-line sm:-mx-7 sm:-mt-7">
+              <div className="-mx-6 -mt-6 mb-7 aspect-[5/3] overflow-hidden rounded-t-[1.5rem] border-b border-line sm:-mx-8 sm:-mt-8">
                 <ProjectVisual project={project} />
               </div>
             )}
@@ -94,7 +94,7 @@ export default function ExhibitSection({ ex, station, number, demo, variant = "g
             </p>
             <h2
               id={titleId}
-              className={`mt-2 font-display font-semibold tracking-tight text-fg ${holo ? "text-3xl sm:text-[2.35rem] sm:leading-[1.1]" : "text-3xl sm:text-[2.1rem]"}`}
+              className={`mt-2 font-display leading-[1.08] font-semibold tracking-[-0.03em] text-fg ${holo ? "text-3xl sm:text-[2.4rem]" : "text-3xl sm:text-[2.25rem]"}`}
             >
               {holo ? (
                 <>
@@ -127,7 +127,10 @@ export default function ExhibitSection({ ex, station, number, demo, variant = "g
               {project.features.map((f) => {
                 if (!holo) {
                   return (
-                    <li key={f.title} className="rounded-lg border border-line bg-white/[0.02] p-3">
+                    <li
+                      key={f.title}
+                      className="rounded-xl border border-line bg-white/[0.02] p-3.5 transition-colors hover:border-white/12 hover:bg-white/[0.035]"
+                    >
                       <p className="text-sm font-medium text-fg">{f.title}</p>
                       <p className="mt-1 text-xs leading-relaxed text-fg-muted">{f.description}</p>
                     </li>

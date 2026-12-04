@@ -56,7 +56,7 @@
     <animate attributeName="fill-opacity" values="0.45;0;0.45" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <circle cx="80" cy="27.5" r="3" fill="#34d399"/>
-  <text x="90" y="31" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#9d9da6">LIVE · MTAHA2588.GITHUB.IO</text>
+  <text x="90" y="31" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#9d9da6">LIVE · MTAHAEMENENT.GITHUB.IO</text>
 
   <!-- Label -->
   <text x="75" y="53" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.4" fill="#f4f4f5">Open Live Portfolio</text>

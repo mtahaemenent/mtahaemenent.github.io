@@ -7,7 +7,7 @@ const env = (typeof import.meta !== "undefined" && import.meta.env) || {};
 const nodeEnv = (typeof process !== "undefined" && process.env) || {};
 
 export const SITE = {
-  url: (env.VITE_SITE_URL || nodeEnv.SITE_URL || "https://mtaha2588.github.io").replace(/\/+$/, ""),
+  url: (env.VITE_SITE_URL || nodeEnv.SITE_URL || "https://mtahaemenent.github.io").replace(/\/+$/, ""),
   name: "Muhammad Taha",
   title: "Muhammad Taha | AI Automation, Machine Learning & Web Development",
   description:

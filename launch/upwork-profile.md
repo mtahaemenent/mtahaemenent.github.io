@@ -30,7 +30,7 @@ How I work:
 3. Weekly updates with something you can try
 4. Delivery of everything you paid for, plus 2 weeks of support
 
-Portfolio, case studies and live demos: https://mtaha2588.github.io
+Portfolio, case studies and live demos: https://mtahaemenent.github.io
 
 Send me a message describing the task; I'll reply with questions or a suggested approach.
 
@@ -53,7 +53,7 @@ Add 3 items with the screenshots in `frontend/public/projects/`:
 >
 > Here's how I'd approach it: [2–3 concrete steps].
 >
-> Similar work: [the most relevant case study link from https://mtaha2588.github.io].
+> Similar work: [the most relevant case study link from https://mtahaemenent.github.io].
 >
 > A quick question so I can give you a fixed quote: [one specific question].
 >

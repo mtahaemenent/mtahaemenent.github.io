@@ -29,18 +29,18 @@ export default function WorkCard({ project, index, exhibit, active, onHover }) {
     : {};
 
   const linkClass =
-    "inline-flex items-center gap-1 rounded text-sm font-medium text-fg underline decoration-line-strong underline-offset-4 transition-colors hover:text-cyan hover:decoration-cyan";
+    "inline-flex items-center gap-1 rounded text-[13px] font-medium text-fg underline decoration-white/20 underline-offset-[5px] transition-colors hover:text-[#ffb3ba] hover:decoration-cyan";
 
   return (
     <article
       {...hover}
-      className={`glass group flex h-full flex-col overflow-hidden rounded-2xl !bg-ink-950/80 transition-colors sm:flex-row lg:flex-col ${active ? "border-cyan/50" : "hover:border-cyan/30"}`}
+      className={`glass spot lift group flex h-full w-full flex-col overflow-hidden rounded-[1.25rem] !bg-ink-950/80 sm:flex-row lg:flex-col ${active ? "!border-cyan/45" : ""}`}
     >
       <Link
         to={`/projects/${project.slug}`}
         tabIndex={-1}
         aria-hidden="true"
-        className="relative block aspect-[16/10] shrink-0 overflow-hidden border-b border-line bg-ink-900 sm:aspect-auto sm:w-[40%] sm:border-r sm:border-b-0 lg:aspect-[16/10] lg:w-full lg:border-r-0 lg:border-b"
+        className="relative m-2 mb-0 block aspect-[16/10] shrink-0 overflow-hidden rounded-[0.9rem] border border-line bg-ink-900 sm:mb-2 sm:aspect-auto sm:w-[40%] lg:mb-0 lg:aspect-[16/10] lg:w-auto"
       >
         {project.thumbnail ? (
           <img
@@ -50,17 +50,28 @@ export default function WorkCard({ project, index, exhibit, active, onHover }) {
             decoding="async"
             width="960"
             height="600"
-            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
           />
         ) : (
           <ProjectVisual project={project} className="absolute inset-0" />
         )}
+        {/* Soft inner vignette so screenshots sit in the card instead of on it */}
+        <span
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/60 via-transparent to-transparent shadow-[inset_0_0_0_1px_rgba(255,255,255,0.04)]"
+          aria-hidden="true"
+        />
+        <span
+          className="absolute top-3 right-3 grid h-8 w-8 translate-y-1 place-items-center rounded-full border border-white/15 bg-ink-950/70 text-fg opacity-0 backdrop-blur transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100"
+          aria-hidden="true"
+        >
+          <ArrowUpRight size={15} />
+        </span>
       </Link>
 
-      <div className="flex min-w-0 flex-1 flex-col p-5">
-        <h3 className="font-display text-lg leading-snug font-semibold text-fg">
-          <span className="mr-1.5 font-mono text-sm text-cyan/80">{String(index + 1).padStart(2, "0")}.</span>
-          <Link to={`/projects/${project.slug}`} className="hover:text-cyan">
+      <div className="flex min-w-0 flex-1 flex-col p-5 sm:p-6">
+        <p className="numeral">{String(index + 1).padStart(2, "0")}</p>
+        <h3 className="mt-1.5 font-display text-xl leading-snug font-semibold tracking-[-0.02em] text-fg">
+          <Link to={`/projects/${project.slug}`} className="transition-colors hover:text-[#ffb3ba]">
             {project.title}
           </Link>
         </h3>
@@ -73,7 +84,7 @@ export default function WorkCard({ project, index, exhibit, active, onHover }) {
           <ul className="mt-3 space-y-1.5 text-sm text-fg-muted">
             {points.map((pt) => (
               <li key={pt} className="flex gap-2.5">
-                <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-cyan" aria-hidden="true" />
+                <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-cyan/80" aria-hidden="true" />
                 {pt}
               </li>
             ))}

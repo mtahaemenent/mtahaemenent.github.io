@@ -105,7 +105,7 @@
     "screenshots": [],
     "links": {
       "demo": "",
-      "github": "https://github.com/mtaha2588/Universal-Avalanche-Portal-Endgame"
+      "github": "https://github.com/mtahaemenent/Universal-Avalanche-Portal-Endgame"
     },
     "whoItHelps": "Disaster-management teams, district authorities and researchers who need one clear, location-specific picture of avalanche exposure during the winter season.",
     "currentStatus": "Portal, data registry, exposure analysis, exports and tests are built (15 automated tests). Hazard/runout layers and the prediction model are not yet connected; the portal shows 'No data' rather than synthetic values until they are.",

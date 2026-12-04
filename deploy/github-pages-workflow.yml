@@ -1,4 +1,4 @@
-# Builds the frontend and publishes it to GitHub Pages (https://mtaha2588.github.io).
+# Builds the frontend and publishes it to GitHub Pages (https://mtahaemenent.github.io).
 # Runs on every push to main, or manually: Actions → "Deploy to GitHub Pages" → Run workflow
 # (CLI: gh workflow run deploy.yml).
 #
@@ -44,7 +44,7 @@ jobs:
         env:
           VITE_API_URL: ${{ vars.VITE_API_URL }}
           VITE_GOATCOUNTER_CODE: ${{ vars.VITE_GOATCOUNTER_CODE }}
-          SITE_URL: https://mtaha2588.github.io
+          SITE_URL: https://mtahaemenent.github.io
           BASE_PATH: /
 
       - uses: actions/configure-pages@v6

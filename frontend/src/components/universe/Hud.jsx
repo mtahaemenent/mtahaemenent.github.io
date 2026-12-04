@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AnimatePresence, motion as m } from "framer-motion";
+import { AnimatePresence, motion as m, useScroll, useSpring } from "framer-motion";
 import { Box, Menu, MessageSquareQuote, X } from "lucide-react";
 import { profile } from "../../data/profile";
 import { universe, useUniverse } from "../../store/universe";
@@ -50,6 +50,9 @@ export default function Hud() {
   const current = STATIONS[Math.min(station, STATIONS.length - 1)];
   const activeId = SECTIONS.find((s) => s.stations.includes(station))?.id;
   const [menuOpen, setMenuOpen] = useState(false);
+  // Hairline reading-progress bar across the top of the page.
+  const { scrollYProgress } = useScroll();
+  const progress = useSpring(scrollYProgress, { stiffness: 140, damping: 30, restDelta: 0.001 });
   const go = (id) => {
     setMenuOpen(false);
     scrollToSection(id);
@@ -64,7 +67,12 @@ export default function Hud() {
     >
       <header className="fixed inset-x-0 top-0 z-40">
         {/* Soft backdrop so page content scrolling underneath never collides with the nav */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-28 bg-gradient-to-b from-ink-950/90 via-ink-950/55 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-28 bg-gradient-to-b from-ink-950/90 via-ink-950/50 to-transparent" />
+        <m.div
+          aria-hidden="true"
+          style={{ scaleX: progress }}
+          className="absolute inset-x-0 top-0 h-px origin-left bg-gradient-to-r from-transparent via-cyan to-[#ffb3ba] shadow-[0_0_12px_rgba(255,42,61,0.8)]"
+        />
         <nav
           className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-20 lg:px-8"
           aria-label="Main"
@@ -74,32 +82,36 @@ export default function Hud() {
             onClick={() => scrollToSection("home")}
             className="group flex items-center gap-3 text-left"
           >
-            <span className="gradient-border relative grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-ink-850/80 font-display text-sm font-bold text-fg backdrop-blur">
+            <span className="gradient-border relative grid h-9 w-9 shrink-0 place-items-center rounded-[11px] bg-gradient-to-b from-ink-700 to-ink-900 font-display text-[13px] font-semibold tracking-tight text-fg shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-rotate-6">
               {profile.initials}
               <span className="absolute -right-0.5 -bottom-0.5 h-2 w-2 rounded-full bg-cyan shadow-[0_0_10px_2px_rgba(255,42,61,0.6)]" />
             </span>
             <span className="hidden flex-col leading-tight sm:flex">
-              <span className="font-mono text-[10px] tracking-[0.3em] text-cyan">AI INTELLIGENCE UNIVERSE</span>
-              <span className="font-display text-sm font-semibold text-fg">{profile.name}</span>
+              <span className="font-display text-[15px] font-semibold tracking-tight text-fg">{profile.name}</span>
+              <span className="font-mono text-[10px] tracking-[0.18em] text-fg-subtle uppercase">
+                AI &amp; Automation Engineer
+              </span>
             </span>
             <span className="sr-only">Back to top</span>
           </button>
 
-          <ul className="glass hidden items-center gap-1 rounded-full p-1 md:flex">
+          <ul className="glass hidden items-center gap-0.5 rounded-full !bg-ink-900/80 p-1 md:flex">
             {SECTIONS.map((s) => (
               <li key={s.id}>
                 <button
                   type="button"
                   onClick={() => scrollToSection(s.id)}
                   aria-current={activeId === s.id ? "true" : undefined}
-                  className={`relative rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${activeId === s.id ? "text-fg" : "text-fg-muted hover:text-fg"}`}
+                  className={`relative rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors lg:px-4 ${activeId === s.id ? "text-fg" : "text-fg-muted hover:text-fg"}`}
                 >
                   {activeId === s.id && (
                     <m.span
                       layoutId="hud-pill"
-                      className="absolute inset-0 -z-10 rounded-full border border-holo-cyan/50 bg-gradient-to-r from-holo-cyan/20 via-holo-blue/20 to-holo-purple/25 shadow-[0_0_18px_-2px_rgba(255,51,71,0.55)]"
+                      className="absolute inset-0 -z-10 rounded-full border border-white/10 bg-white/[0.07] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    />
+                    >
+                      <span className="absolute -bottom-px left-1/2 h-px w-5 -translate-x-1/2 bg-cyan shadow-[0_0_8px_1px_rgba(255,42,61,0.8)]" />
+                    </m.span>
                   )}
                   {s.label}
                 </button>

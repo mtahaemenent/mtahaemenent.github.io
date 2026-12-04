@@ -21,7 +21,7 @@ What you get:
 
 How it works: message me first with your task → I send a fixed quote → you get progress updates → delivery with 2 weeks of support.
 
-Portfolio and live demos: https://mtaha2588.github.io
+Portfolio and live demos: https://mtahaemenent.github.io
 
 **Packages:**
 | | Basic | Standard | Premium |
@@ -75,7 +75,7 @@ What you get:
 • Basic SEO, a contact form and analytics
 • Deployment to your domain and a handover guide
 
-See my own site, built from scratch with React and Three.js: https://mtaha2588.github.io
+See my own site, built from scratch with React and Three.js: https://mtahaemenent.github.io
 
 **Packages:** Basic: landing page · Standard: multi-page business site · Premium: web app / MVP. Price [$] / [$] / [$], delivery [days].
 

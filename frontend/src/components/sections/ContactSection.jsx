@@ -55,9 +55,11 @@ export default function ContactSection() {
               <a
                 href={href}
                 {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="flex items-center gap-3 rounded-lg border border-line p-3 transition-colors hover:border-cyan/40 hover:bg-white/[0.03]"
+                className="group flex items-center gap-3 rounded-xl border border-line bg-white/[0.02] p-3 transition-all duration-300 hover:-translate-y-0.5 hover:border-white/15 hover:bg-white/[0.04]"
               >
-                <Icon size={18} className="shrink-0 text-cyan" aria-hidden="true" />
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.03] text-fg-muted transition-colors group-hover:text-cyan">
+                  <Icon size={17} aria-hidden="true" />
+                </span>
                 <span className="min-w-0">
                   <span className="block text-xs text-fg-subtle">{label}</span>
                   <span className="block truncate text-sm text-fg">{value}</span>

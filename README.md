@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://mtaha2588.github.io/">
+<a href="https://mtahaemenent.github.io/">
   <img src=".github/assets/open-portfolio.svg" alt="Open the live portfolio" width="440">
 </a>
 
 <br><br>
 
-<a href="https://mtaha2588.github.io/">
+<a href="https://mtahaemenent.github.io/">
   <img src="frontend/public/og-image.png" alt="Muhammad Taha: AI automation, machine learning and web development portfolio" width="820">
 </a>
 
@@ -75,8 +75,8 @@ AI-Developer-Portfolio/
 ### Quick start (Windows, macOS and Linux)
 
 ```bash
-git clone https://github.com/mtaha2588/mtaha2588.github.io.git
-cd mtaha2588.github.io
+git clone https://github.com/mtahaemenent/mtahaemenent.github.io.git
+cd mtahaemenent.github.io
 npm run setup     # one time: Python environment + packages, backend/.env, frontend packages
 npm run dev       # starts the backend and the website together (Ctrl+C stops both)
 ```
@@ -157,7 +157,7 @@ cd ..\backend
 
 ## 4. Deploy (free)
 
-Live site: **https://mtaha2588.github.io**, hosted free on GitHub Pages. No server is needed: the three project demos run in the visitor's browser (`frontend/src/lib/demoLocal.js`, a port of the Python rules in `backend/app/demos/`), and the contact form opens the visitor's email app with the message filled in.
+Live site: **https://mtahaemenent.github.io**, hosted free on GitHub Pages. No server is needed: the three project demos run in the visitor's browser (`frontend/src/lib/demoLocal.js`, a port of the Python rules in `backend/app/demos/`), and the contact form opens the visitor's email app with the message filled in.
 
 ### a) Publish an update
 
@@ -201,7 +201,7 @@ Tables are created automatically on startup (`Base.metadata.create_all`). Once t
 | `npm run setup` says Node is too old             | Install Node 22 LTS from nodejs.org (Vite needs 20.19+ or 22.12+).                                                                                                                |
 | `Port 5173` / `8000` already in use              | Close the other copy (Ctrl+C in its terminal), or use other ports: `API_PORT=8010 WEB_PORT=5180 npm run dev` (PowerShell: `$env:API_PORT=8010; $env:WEB_PORT=5180; npm run dev`). |
 | Demo panels say "API offline" locally            | Start the backend on port 8000.                                                                                                                                                   |
-| Browser console shows a CORS error in production | `CORS_ORIGINS` on Render must be exactly `https://mtaha2588.github.io` (no trailing slash).                                                                                       |
+| Browser console shows a CORS error in production | `CORS_ORIGINS` on Render must be exactly `https://mtahaemenent.github.io` (no trailing slash).                                                                                       |
 | Contact form offers "Send by email" instead      | The API is asleep or `VITE_API_URL` isn't set: set the repository variable and re-run the Pages workflow.                                                                         |
 | 3D looks slow on a device                        | Use the **3D On/Off** switch; quality also lowers itself automatically.                                                                                                           |
 | Case-study URL gives 404                         | Check the Pages workflow ran: the build writes `dist/projects/<slug>/index.html` for each project.                                                                                |

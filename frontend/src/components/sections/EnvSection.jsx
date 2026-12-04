@@ -18,11 +18,11 @@ export default function EnvSection({ id, station, eyebrow, title, intro, wide = 
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className={`pointer-events-auto w-full ${wide ? "max-w-[40rem]" : "max-w-[36rem]"}`}>
-          <div className="glass gradient-border rounded-2xl !bg-ink-950/70 p-5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)] sm:p-7">
+          <div className="glass gradient-border rounded-[1.5rem] !bg-ink-950/75 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_40px_100px_-40px_rgba(0,0,0,0.95)] sm:p-8">
             <p className="eyebrow">{eyebrow}</p>
             <h2
               id={titleId}
-              className="mt-3 font-display text-3xl font-semibold tracking-tight text-fg sm:text-[2.1rem]"
+              className="mt-4 font-display text-3xl leading-[1.08] font-semibold tracking-[-0.03em] text-fg sm:text-[2.25rem]"
             >
               {title}
             </h2>

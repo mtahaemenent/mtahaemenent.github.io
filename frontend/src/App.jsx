@@ -5,6 +5,7 @@ import UniverseStage from "./components/universe/UniverseStage";
 import UniversePage from "./pages/UniversePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import { trackPageView } from "./lib/analytics";
+import { installSpotlight } from "./lib/spotlight";
 
 // Case studies and notes (with the Markdown parser) load only when visited.
 const ProjectPage = lazy(() => import("./pages/ProjectPage"));
@@ -53,6 +54,7 @@ function AnimatedRoutes() {
 }
 
 export default function App() {
+  useEffect(() => installSpotlight(), []);
   return (
     // reducedMotion="user": Framer Motion honours the OS "reduce motion" setting everywhere.
     <MotionConfig reducedMotion="user">
