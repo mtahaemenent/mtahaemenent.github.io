@@ -20,7 +20,7 @@ export const profile = {
   intro:
     "Mechatronics engineer (NUST) working across hardware, software and control systems. I turn business problems into working AI automations, computer-vision and machine-learning models, web apps and satellite-data analysis.",
 
-  location: "Rawalpindi, Pakistan",
+  location: "Islamabad, Pakistan",
   timezones: "Based in Pakistan · Works with US/UK/EU time zones",
 
   // Contact & social. Use full URLs.
@@ -54,7 +54,7 @@ export const profile = {
 
   about: {
     paragraphs: [
-      "I'm Muhammad Taha, a Mechatronics Engineering graduate of NUST (class of 2026) based in Rawalpindi, Pakistan. Mechatronics trained me to think in whole systems: sensors and hardware, the software that reads them, and the control logic that acts on them. I bring that same end-to-end view to AI and software projects.",
+      "I'm Muhammad Taha, a Mechatronics Engineering graduate of NUST (class of 2026) based in Islamabad, Pakistan. Mechatronics trained me to think in whole systems: sensors and hardware, the software that reads them, and the control logic that acts on them. I bring that same end-to-end view to AI and software projects.",
       "My work spans machine learning and computer vision (including CNN models and satellite imagery), AI automation, and full-stack web development. I co-authored an IEEE conference paper on machine-learning-based energy prediction for hybrid solar-wind energy harvesters, and I've worked on web, portal and data projects during internships at NDMA, NICAT/NASTAP and NCRA.",
       "Today I help startups and small businesses with AI automations, ML and computer-vision systems, business websites and web apps, and geospatial analysis with Google Earth Engine. Every case study on this site states its real status, so you can see exactly what is built and what is in progress.",
     ],

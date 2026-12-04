@@ -67,7 +67,7 @@ function jsonLd() {
     image: SITE.url + SITE.image,
     jobTitle: "AI Automation & Machine Learning Engineer",
     description: SITE.description,
-    address: { "@type": "PostalAddress", addressLocality: "Rawalpindi", addressCountry: "PK" },
+    address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
     alumniOf: { "@type": "CollegeOrUniversity", name: "National University of Sciences and Technology (NUST)" },
     knowsAbout: [
       "AI automation",
@@ -89,7 +89,7 @@ function jsonLd() {
     image: SITE.url + SITE.image,
     description: SITE.description,
     areaServed: ["US", "GB", "EU", "Worldwide"],
-    address: { "@type": "PostalAddress", addressLocality: "Rawalpindi", addressCountry: "PK" },
+    address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
     founder: { "@type": "Person", name: profile.name },
     hasOfferCatalog: {
       "@type": "OfferCatalog",

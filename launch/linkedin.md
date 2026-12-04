@@ -10,7 +10,7 @@ AI Automation & Machine Learning Engineer | I build AI automations, ML/computer-
 
 I build AI automations, machine-learning systems and websites that save businesses time.
 
-I'm a Mechatronics engineer from NUST (class of 2026), based in Rawalpindi, Pakistan, and I work with startups and small businesses in US, UK and EU time zones. Mechatronics trained me to think in whole systems (hardware, software and control), and I bring that end-to-end view to every project.
+I'm a Mechatronics engineer from NUST (class of 2026), based in Islamabad, Pakistan, and I work with startups and small businesses in US, UK and EU time zones. Mechatronics trained me to think in whole systems (hardware, software and control), and I bring that end-to-end view to every project.
 
 What I can help with:
 • AI automation & agents: workflows that read, sort, summarise and act on your data, with logs and a human-review step where it matters
