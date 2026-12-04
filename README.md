@@ -1,3 +1,19 @@
+<div align="center">
+
+<a href="https://mtaha2588.github.io/">
+  <img src=".github/assets/open-portfolio.svg" alt="Open the live portfolio" width="440">
+</a>
+
+<br><br>
+
+<a href="https://mtaha2588.github.io/">
+  <img src="frontend/public/og-image.png" alt="Muhammad Taha: AI automation, machine learning and web development portfolio" width="820">
+</a>
+
+<br><br>
+
+</div>
+
 # AI Intelligence Universe
 
 An immersive 3D developer portfolio for an **AI Developer · AI Automation Engineer · Full-Stack Developer**. Visitors fly through a holographic universe built with real WebGL geometry: each project is a 3D exhibition connected to a working backend demo.
